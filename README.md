@@ -2,11 +2,11 @@
 
 # Nebari Software Packs
 
-_Last regenerated: 2026-12-01T05:23:37Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
+_Last regenerated: 2026-12-01T11:16:22Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
 
 ## At a glance
 
-- 0 GA · 8 Beta · 6 Alpha · 1 Experimental · 0 Deprecated
+- 0 GA · 8 Beta · 6 Alpha · 2 Experimental · 0 Deprecated
 - 1 packs flagged · breakdown: stale: 1
 
 ## Packs
@@ -28,6 +28,7 @@ _Last regenerated: 2026-12-01T05:23:37Z. Trigger a refresh via the `Refresh pack
 | [Nebari Frames](https://github.com/nebari-dev/nebari-frames) | Nebari Frames is the registry and exchange for Frames: scoped, text-based artifacts that carry organizational context into AI conversations. | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | v0.1.7 (Aug 19) | Nov 04 | – | MCP/Claude requires manual realm config (enable DCR + default-scope audience mapper); see docs/conn… |
 | [Apps Pack](https://github.com/nebari-dev/apps-pack) | Launch, manage, and observe static web applications on a Nebari cluster. | Alpha | [@jbouder](https://github.com/jbouder) | Full | No | nebari-apps-0.1.0 (Oct 19) | Nov 19 | – | access.groups is enforced at the gateway by nebari-operator (403 for everyone else; full group path… |
 | [Harbor Pack](https://github.com/nebari-dev/harbor-pack) | A Nebari software pack that runs Harbor | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | – | Oct 29 | – | – |
+| [OCI Mirror Pack](https://github.com/nebari-dev/oci-mirror-pack) | Pull-through OCI mirror for Nebari clusters (conda-forge via pixi) | Experimental | [@dcmcand](https://github.com/dcmcand) | None | Yes | nebari-oci-mirror-0.1.0-alpha.1 (Dec 01) | Dec 01 | – | Experimental: prerelease charts only. Do not demo. |
 
 ## Column reference
 
@@ -62,4 +63,4 @@ To add a pack to this dashboard:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
-_Generated: 2026-12-01T05:23:37Z_
+_Generated: 2026-12-01T11:16:22Z_
