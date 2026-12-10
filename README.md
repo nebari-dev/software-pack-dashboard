@@ -2,11 +2,11 @@
 
 # Nebari Software Packs
 
-_Last regenerated: 2026-12-10T10:11:05Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
+_Last regenerated: 2026-12-10T11:46:44Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
 
 ## At a glance
 
-- 0 GA · 8 Beta · 6 Alpha · 2 Experimental · 0 Deprecated
+- 0 GA · 8 Beta · 6 Alpha · 3 Experimental · 0 Deprecated
 - 1 packs flagged · breakdown: stale: 1
 
 ## Packs
@@ -29,6 +29,7 @@ _Last regenerated: 2026-12-10T10:11:05Z. Trigger a refresh via the `Refresh pack
 | [Apps Pack](https://github.com/nebari-dev/apps-pack) | Launch, manage, and observe static web applications on a Nebari cluster. | Alpha | [@jbouder](https://github.com/jbouder) | Full | No | nebari-apps-0.1.0 (Oct 19) | Dec 01 | – | access.groups is enforced at the gateway by nebari-operator (403 for everyone else; full group path… |
 | [Harbor Pack](https://github.com/nebari-dev/harbor-pack) | A Nebari software pack that runs Harbor | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | harbor-pack-0.1.1 (Dec 10) | Dec 10 | – | – |
 | [OCI Mirror Pack](https://github.com/nebari-dev/oci-mirror-pack) | Pull-through OCI mirror for Nebari clusters (conda-forge via pixi) | Experimental | [@dcmcand](https://github.com/dcmcand) | None | Yes | nebari-oci-mirror-0.1.0-alpha.1 (Dec 01) | Dec 01 | – | Experimental: prerelease charts only. Do not demo. |
+| [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@ns-mkusper](https://github.com/ns-mkusper) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 10 | – | – |
 
 ## Column reference
 
@@ -63,4 +64,4 @@ To add a pack to this dashboard:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
-_Generated: 2026-12-10T10:11:05Z_
+_Generated: 2026-12-10T11:46:44Z_
