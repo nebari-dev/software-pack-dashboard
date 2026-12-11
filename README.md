@@ -2,7 +2,7 @@
 
 # Nebari Software Packs
 
-_Last regenerated: 2026-12-11T04:03:45Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
+_Last regenerated: 2026-12-11T21:39:14Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
 
 ## At a glance
 
@@ -14,7 +14,7 @@ _Last regenerated: 2026-12-11T04:03:45Z. Trigger a refresh via the `Refresh pack
 | Pack | Description | Level | Owner | NebariApp | Standalone | Last release | Last commit | Flags | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 | [Data Science Pack](https://github.com/nebari-dev/data-science-pack) | Multi-user JupyterHub with Nebari's data science images and jhub-apps for publishing notebooks, dashboards, and apps from the browser. | Beta | [@aktech](https://github.com/aktech) | Full | No | nebari-data-science-pack-0.1.7 (Oct 20) | Dec 04 | – | – |
-| [LLM Serving Pack](https://github.com/nebari-dev/llm-serving-pack) | Self-hosted LLM serving via llm-d. Includes per-model OIDC access control, API key management, and Envoy AI Gateway token counting and rate limiting. | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | nebari-llm-serving-0.1.4 (Aug 17) | Dec 10 | – | – |
+| [LLM Serving Pack](https://github.com/nebari-dev/llm-serving-pack) | Self-hosted LLM serving via llm-d. Includes per-model OIDC access control, API key management, and Envoy AI Gateway token counting and rate limiting. | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | nebari-llm-serving-0.1.4 (Aug 17) | Dec 11 | – | – |
 | [Chat Pack](https://github.com/nebari-dev/chat-pack) | A drop-in chat application with a React frontend and a Ravnar/AG-UI backend. | Alpha | [@pmeier](https://github.com/pmeier) | Full | Yes | chart/v0.0.27 (Sep 07) | Dec 01 | – | – |
 | [Nebi Pack](https://github.com/nebari-dev/nebi-pack) | Nebi environment management for teams: versioned, shareable Pixi environments with rollback, backed by Keycloak SSO and PostgreSQL. | Beta | [@aktech](https://github.com/aktech) | Full | Yes | nebari-nebi-pack-0.1.5 (Nov 24) | Nov 30 | – | – |
 | [LGTM Pack](https://github.com/nebari-dev/lgtm-pack) | Cluster observability with the Grafana LGTM stack: Loki logs, Tempo traces, Mimir metrics, and Grafana dashboards. | Beta | [@tylerpotts](https://github.com/tylerpotts) | N/A | – | nebari-lgtm-pack-0.2.2 (Dec 04) | Dec 04 | – | – |
@@ -29,7 +29,7 @@ _Last regenerated: 2026-12-11T04:03:45Z. Trigger a refresh via the `Refresh pack
 | [Apps Pack](https://github.com/nebari-dev/apps-pack) | Launch, manage, and observe static web applications on a Nebari cluster. | Alpha | [@jbouder](https://github.com/jbouder) | Full | No | nebari-apps-0.1.0 (Oct 19) | Dec 01 | – | access.groups is enforced at the gateway by nebari-operator (403 for everyone else; full group path… |
 | [Harbor Pack](https://github.com/nebari-dev/harbor-pack) | A Nebari software pack that runs Harbor | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | harbor-pack-0.1.1 (Dec 10) | Dec 10 | – | – |
 | [OCI Mirror Pack](https://github.com/nebari-dev/oci-mirror-pack) | Pull-through OCI mirror for Nebari clusters (conda-forge via pixi) | Experimental | [@dcmcand](https://github.com/dcmcand) | None | Yes | nebari-oci-mirror-0.1.0-alpha.1 (Dec 01) | Dec 01 | – | Experimental: prerelease charts only. Do not demo. |
-| [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@ns-mkusper](https://github.com/ns-mkusper) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 10 | – | – |
+| [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@ns-mkusper](https://github.com/ns-mkusper) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 11 | – | – |
 
 ## Column reference
 
@@ -64,4 +64,4 @@ To add a pack to this dashboard:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
-_Generated: 2026-12-11T04:03:45Z_
+_Generated: 2026-12-11T21:39:14Z_
