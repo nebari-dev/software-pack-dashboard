@@ -2,7 +2,7 @@
 
 # Nebari Software Packs
 
-_Last regenerated: 2026-12-21T16:31:25Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
+_Last regenerated: 2026-12-21T23:23:46Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
 
 ## At a glance
 
@@ -29,7 +29,7 @@ _Last regenerated: 2026-12-21T16:31:25Z. Trigger a refresh via the `Refresh pack
 | [Apps Pack](https://github.com/nebari-dev/apps-pack) | Launch, manage, and observe static web applications on a Nebari cluster. | Alpha | [@jbouder](https://github.com/jbouder) | Full | No | nebari-apps-0.1.0 (Oct 19) | Dec 01 | – | access.groups is enforced at the gateway by nebari-operator (403 for everyone else; full group path… |
 | [Harbor Pack](https://github.com/nebari-dev/harbor-pack) | A Nebari software pack that runs Harbor | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | harbor-pack-0.1.1 (Dec 10) | Dec 10 | – | – |
 | [OCI Mirror Pack](https://github.com/nebari-dev/oci-mirror-pack) | Pull-through OCI mirror for Nebari clusters (conda-forge via pixi) | Experimental | [@dcmcand](https://github.com/dcmcand) | None | Yes | nebari-oci-mirror-0.1.0-alpha.1 (Dec 01) | Dec 01 | – | Experimental: prerelease charts only. Do not demo. |
-| [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@ns-mkusper](https://github.com/ns-mkusper) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 20 | – | – |
+| [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@0guban0v](https://github.com/0guban0v) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 21 | – | – |
 
 ## Column reference
 
@@ -64,4 +64,4 @@ To add a pack to this dashboard:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
-_Generated: 2026-12-21T16:31:25Z_
+_Generated: 2026-12-21T23:23:46Z_
