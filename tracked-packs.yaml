@@ -20,3 +20,4 @@ packs:
   - repo: nebari-dev/harbor-pack
   - repo: nebari-dev/oci-mirror-pack
   - repo: nebari-dev/data-engineering-pack
+  - repo: nebari-dev/analytics-pack
