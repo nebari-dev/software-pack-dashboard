@@ -14,5 +14,6 @@
   "/nebari-frames/pagefind/",
   "/apps-pack/pagefind/",
   "/harbor-pack/pagefind/",
-  "/data-engineering-pack/pagefind/"
+  "/data-engineering-pack/pagefind/",
+  "/analytics-pack/pagefind/"
 ]

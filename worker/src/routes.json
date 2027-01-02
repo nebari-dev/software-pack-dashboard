@@ -16,5 +16,6 @@
   "apps-pack": "https://apps-pack.pages.dev",
   "harbor-pack": "https://harbor-pack.pages.dev",
   "data-engineering-pack": "https://data-engineering-pack.pages.dev",
+  "analytics-pack": "https://analytics-pack.pages.dev",
   "building-a-software-pack": "https://nebari-software-pack-template.pages.dev"
 }
