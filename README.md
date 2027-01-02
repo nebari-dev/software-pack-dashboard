@@ -2,7 +2,7 @@
 
 # Nebari Software Packs
 
-_Last regenerated: 2027-01-02T16:06:41Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
+_Last regenerated: 2027-01-02T17:49:34Z. Trigger a refresh via the `Refresh pack dashboard` workflow._
 
 ## At a glance
 
@@ -25,12 +25,12 @@ _Last regenerated: 2027-01-02T16:06:41Z. Trigger a refresh via the `Refresh pack
 | [Pi Coding Agent Pack](https://github.com/nebari-dev/pi-coding-agent-pack) | Extends Nebari's JupyterHub with a Pi coding-agent workflow: named-server profiles, session sharing, and optional relay adapters. | Experimental | [@nenb](https://github.com/nenb) | N/A | – | – | Oct 09 | – | – |
 | [skillsctl](https://github.com/nebari-dev/skillsctl) | CLI and registry server for discovering, installing, and publishing Claude Code skills | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | v0.3.2 (Dec 23) | Dec 23 | – | – |
 | [Langfuse Pack](https://github.com/nebari-dev/langfuse-pack) | Langfuse LLM observability: tracing, evals, prompt management, and metrics for debugging and improving LLM apps. | Alpha | [@dcmcand](https://github.com/dcmcand) | Full | Yes | nebari-langfuse-0.1.0 (Jun 11) | Oct 09 | – | App-native Keycloak SSO; set the Keycloak issuer and hostname in values. Bundled datastores use fro… |
-| [Nebari Frames](https://github.com/nebari-dev/nebari-frames) | Nebari Frames is the registry and exchange for Frames: scoped, text-based artifacts that carry organizational context into AI conversations. | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | v0.1.12 (Dec 27) | Jan 01 | – | MCP/Claude requires manual realm config (enable DCR + default-scope audience mapper); see docs/conn… |
+| [Nebari Frames](https://github.com/nebari-dev/nebari-frames) | Nebari Frames is the registry and exchange for Frames: scoped, text-based artifacts that carry organizational context into AI conversations. | Beta | [@dcmcand](https://github.com/dcmcand) | Full | Yes | v0.1.12 (Dec 27) | Jan 02 | – | MCP/Claude requires manual realm config (enable DCR + default-scope audience mapper); see docs/conn… |
 | [Apps Pack](https://github.com/nebari-dev/apps-pack) | Launch, manage, and observe static web applications on a Nebari cluster. | Alpha | [@jbouder](https://github.com/jbouder) | Full | No | nebari-apps-0.1.0 (Oct 19) | Jan 01 | – | access.groups is enforced at the gateway by nebari-operator (403 for everyone else; full group path… |
 | [Harbor Pack](https://github.com/nebari-dev/harbor-pack) | A Nebari software pack that runs Harbor | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | harbor-pack-0.1.1 (Dec 10) | Dec 10 | – | – |
 | [OCI Mirror Pack](https://github.com/nebari-dev/oci-mirror-pack) | Pull-through OCI mirror for Nebari clusters (conda-forge via pixi) | Experimental | [@dcmcand](https://github.com/dcmcand) | None | Yes | nebari-oci-mirror-0.1.0-alpha.1 (Dec 01) | Dec 01 | – | Experimental: prerelease charts only. Do not demo. |
 | [Data Engineering Pack](https://github.com/nebari-dev/data-engineering-pack) | A Nebari software pack for standing up a data-engineering workspace with orchestration, lineage, metadata, and Nebari-native access patterns. | Experimental | [@0guban0v](https://github.com/0guban0v) | Full | Yes | nebari-data-engineering-pack-0.1.0-alpha.1 (Sep 14) | Dec 24 | – | – |
-| [Analytics Pack](https://github.com/nebari-dev/analytics-pack) | Web Analytics Software Pack for Nebari | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | analytics-pack-0.1.1 (Jan 02) | Jan 02 | – | Umami 3.4 + builtin PostgreSQL behind a NebariApp; a bootstrap Job rotates the admin password, mint… |
+| [Analytics Pack](https://github.com/nebari-dev/analytics-pack) | Web Analytics Software Pack for Nebari | Alpha | [@jbouder](https://github.com/jbouder) | Full | Yes | analytics-pack-0.1.3 (Jan 02) | Jan 02 | – | Umami 3.4 + builtin PostgreSQL behind a NebariApp; a bootstrap Job rotates the admin password, mint… |
 
 ## Column reference
 
@@ -65,4 +65,4 @@ To add a pack to this dashboard:
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
-_Generated: 2027-01-02T16:06:41Z_
+_Generated: 2027-01-02T17:49:34Z_
